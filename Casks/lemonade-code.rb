@@ -1,9 +1,9 @@
 cask "lemonade-code" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.0.8"
-  sha256 arm:   "4338eb0a71d010baa8812f5cecc5781eecbb6a3aa69750fa40b1c55b21c56bce",
-         intel: "c97a32abade4645a4c1fcf6eac7871a760d8a714f3ecbffa67d6b32a017c07ea"
+  version "0.0.9"
+  sha256 arm:   "e6ed27c2fba25c73d4af54ff4b0edb86146aac0a4a057fea0bf31879fa044d7a",
+         intel: "aba168d0ea36a483cf312ea3b2cb15b70b1f51b4085a99fc1d9c663a351b2222"
 
   url "https://github.com/williankl/l-code/releases/download/v#{version}/Lemonade-Code-#{version}-macos-#{arch}.dmg"
   name "Lemonade Code"
